@@ -1,0 +1,50 @@
+{
+  "app": {
+    "display_name": "CARO VÔ TẬN",
+    "application_id": "vn.nguyentansi.carovotans",
+    "orientation": "portrait"
+  },
+  "board": {
+    "default_size": [
+      15,
+      15
+    ],
+    "cell_size_adaptive": true,
+    "scrollable": true
+  },
+  "ai": {
+    "enabled": true,
+    "levels": {
+      "easy": {
+        "label": "Dễ",
+        "strategy": "ưu tiên nước thắng và chặn nước thắng; còn lại chọn nước hợp lệ"
+      },
+      "medium": {
+        "label": "Trung bình",
+        "strategy": "chấm điểm tấn công và phòng thủ"
+      },
+      "hard": {
+        "label": "Khó",
+        "strategy": "tìm kiếm sâu, đánh giá thế cờ và chặn chuỗi nguy hiểm"
+      }
+    }
+  },
+  "wifi": {
+    "enabled": true,
+    "transport": "local_network",
+    "internet_required": false,
+    "host_authoritative": true,
+    "features": [
+      "create_room",
+      "join_room",
+      "sync_moves",
+      "reconnect",
+      "new_game"
+    ]
+  },
+  "persistence": {
+    "database": "caro_vo_tan.sqlite",
+    "save_match_history": true,
+    "save_scores": true
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "game": {
+    "id": "caro_vo_tan",
+    "name": "CARO VÔ TẬN",
+    "version": "1.0.0",
+    "language": "vi",
+    "platform": "android",
+    "offline_first": true
+  },
+  "credits": {
+    "role": "CHUYÊN VIÊN THỰC HIỆN",
+    "name": "NGUYỄN TẤN SĨ",
+    "copyright": "© 2026 – CARO VÔ TẬN"
+  },
+  "appearance": {
+    "theme": "paper",
+    "paper_color": "#F6F0DF",
+    "board_color": "#FBF7EB",
+    "grid_color": "#D3C9B4",
+    "x_color": "#2468B4",
+    "o_color": "#D34D43",
+    "piece_symbols": {
+      "player_1": "X",
+      "player_2": "O"
+    }
+  },
+  "modes": [
+    {
+      "id": "local_two_players",
+      "name": "Hai người chơi",
+      "network_required": false
+    },
+    {
+      "id": "computer",
+      "name": "Đấu với máy tính",
+      "network_required": false,
+      "difficulty": [
+        "Dễ",
+        "Trung bình",
+        "Khó"
+      ]
+    },
+    {
+      "id": "same_wifi",
+      "name": "Chơi qua cùng mạng Wi-Fi",
+      "network_required": true,
+      "internet_required": false,
+      "connection": "LAN"
+    }
+  ],
+  "rules": {
+    "winning_length": 5,
+    "directions": [
+      "horizontal",
+      "vertical",
+      "diagonal_down",
+      "diagonal_up"
+    ],
+    "blocked_ends": {
+      "both_ends_blocked": "not_win",
+      "one_end_blocked": "win",
+      "zero_ends_blocked": "win",
+      "blocking_piece": "opponent_piece"
+    },
+    "overline": "five_or_more_consecutive",
+    "board": {
+      "initial_rows": 15,
+      "initial_columns": 15,
+      "expand_after_total_moves": 30,
+      "expand_rows_by": 2,
+      "expand_columns_by": 2,
+      "preserve_existing_pieces": true
+    }
+  },
+  "win_effects": {
+    "lock_board": true,
+    "highlight_winning_five": true,
+    "highlight_animation": "soft_pulse",
+    "paper_confetti": true,
+    "confetti_duration_seconds": 3,
+    "play_sound": true,
+    "loser_message": "Lêu lêu! Gà quá, thua rồi nha!",
+    "draw_message": "Ván cờ hòa!",
+    "show_play_again": true,
+    "show_main_menu": true
+  },
+  "audio": {
+    "default_enabled": true,
+    "allow_mute_in_settings": true
+  }
+}
