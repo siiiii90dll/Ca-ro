@@ -16,8 +16,7 @@ jobs:
       - name: Checkout source
         uses: actions/checkout@v4
 
-      - name: Extract Android source
-        run: unzip -o CARO_VO_TAN_Android_Source_v1.zip -d .
+    
 
       - name: Set up Java 17
         uses: actions/setup-java@v4
