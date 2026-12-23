@@ -1,0 +1,16 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'vn.nguyentansi.carovotans'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'vn.nguyentansi.carovotans'
+        minSdk 23
+        targetSdk 35
+        versionCode 1
+        versionName '1.0'
+    }
+}
